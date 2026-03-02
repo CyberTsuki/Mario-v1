@@ -1,0 +1,23 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objects","order":2,"path":"folders/Objects.yy",},
+    {"name":"Sprite","order":1,"path":"folders/Sprite.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"oCoins","order":4,"path":"objects/oCoins/oCoins.yy",},
+    {"name":"oFlag","order":1,"path":"objects/oFlag/oFlag.yy",},
+    {"name":"oPlatformer","order":2,"path":"objects/oPlatformer/oPlatformer.yy",},
+    {"name":"oPurple","order":5,"path":"objects/oPurple/oPurple.yy",},
+    {"name":"oRun","order":7,"path":"objects/oRun/oRun.yy",},
+    {"name":"oSolid","order":3,"path":"objects/oSolid/oSolid.yy",},
+    {"name":"oSpikes","order":3,"path":"objects/oSpikes/oSpikes.yy",},
+    {"name":"oWorld","order":6,"path":"objects/oWorld/oWorld.yy",},
+    {"name":"sCoins","order":4,"path":"sprites/sCoins/sCoins.yy",},
+    {"name":"sFlag","order":1,"path":"sprites/sFlag/sFlag.yy",},
+    {"name":"sPlatformer","order":2,"path":"sprites/sPlatformer/sPlatformer.yy",},
+    {"name":"sPurple","order":5,"path":"sprites/sPurple/sPurple.yy",},
+    {"name":"sRun","order":7,"path":"sprites/sRun/sRun.yy",},
+    {"name":"sSpikes","order":3,"path":"sprites/sSpikes/sSpikes.yy",},
+    {"name":"sWorld","order":6,"path":"sprites/sWorld/sWorld.yy",},
+  ],
+}
